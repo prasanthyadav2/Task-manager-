@@ -1,4 +1,4 @@
-# Task Manager (Full-Stack Beginner Project)
+# Task Manager 
 
 ## Overview
 A simple full-stack Task Manager app with user authentication (register/login), built with:
